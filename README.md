@@ -1,37 +1,38 @@
-<!-- PROFIL HEADER -->
-<h1 align="center">Hey there 👋, I'm Farhan Ardiansyah</h1>
-<h3 align="center">💻 Informatics Student | 🎨 UI/UX Designer | 🧠 Frontend Developer</h3>
+# Hi, I'm Farhan Ardiansyah
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=00F7FF&center=true&vCenter=true&width=435&lines=Welcome+to+my+GitHub!;Frontend+Dev+%2F+UI%2FUX+Designer;Design.+Code.+Create." alt="Typing SVG" />
-</p>
+**Informatics Student · UI/UX Designer · Frontend Developer**
 
 ---
 
-## 🚀 About Me
-🎓 I’m a passionate Informatics student at **Universitas Amikom Yogyakarta**  
-🎨 UI/UX enthusiast & Frontend lover with attention to detail  
-💼 Currently building web-based projects and sharpening design skills  
-📌 Motto: *"Selalu profesional di segala urusan."*
+### About Me
+
+I'm an Informatics student at **Universitas Amikom Yogyakarta** with an interest in UI/UX design and frontend development.
+
+I enjoy creating clean, functional, and user-friendly digital experiences through design and code.
+
+- 🎓 Informatics Student at Universitas Amikom Yogyakarta
+- 🎨 Interested in UI/UX Design
+- 💻 Exploring Frontend Development
+- ✦ *"Selalu profesional di segala urusan."*
 
 ---
 
-## 🧰 Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,figma,github,vscode" />
-</p>
+### Tech Stack
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,figma,github,vscode&theme=light](https://skillicons.dev/icons?i=html,css,figma,github,vscode\&theme=light)" />
+\</p>
 
 ---
 
-## 🌐 Let's Connect
-<p align="center">
-  <a href="mailto:ardiansyahfarhan248@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-  <a href="mailto:farhanrdiansyah@students.amikom.ac.id"><img src="https://img.shields.io/badge/Amikom%20Mail-purple?style=flat&logo=gmail&logoColor=white" /></a>
-  <a href="https://instagram.com/frhnardns_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
-  <a href="https://tiktok.com/@_fannsl"><img src="https://img.shields.io/badge/TikTok-black?style=flat&logo=tiktok&logoColor=white" /></a>
-</p>
+### Connect With Me
+
+\<p align="center">   \<a href="mailto\:ardiansyahfarhan248\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-333333?style=flat-square\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://instagram.com/frhnardns\_](https://instagram.com/frhnardns_)">     \<img src="[https://img.shields.io/badge/Instagram-333333?style=flat-square&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-333333?style=flat-square\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://tiktok.com/@\_fannsl](https://tiktok.com/@_fannsl)">     \<img src="[https://img.shields.io/badge/TikTok-333333?style=flat-square&logo=tiktok&logoColor=white](https://img.shields.io/badge/TikTok-333333?style=flat-square\&logo=tiktok\&logoColor=white)" />   \</a> \</p>
 
 ---
 
-### 🎯 Terima kasih sudah berkunjung ke profil saya!
-
+\<p align="center">
+&#x20; \<sub>Thanks for visiting my profile.\</sub>
+&#x20; \<br/>
+&#x20; \<sub>Designed with simplicity in mind.\</sub>
+\</p>
