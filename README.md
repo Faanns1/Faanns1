@@ -29,29 +29,6 @@ I'm an Informatics student at **Universitas Amikom Yogyakarta** who enjoys build
 
 ---
 
-### GitHub Statistics
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Faanns1&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=9ca3af&icon_color=9ca3af" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Faanns1&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=9ca3af" />
-</p>
-
----
-
-### Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Faanns1&bg_color=0d1117&color=9ca3af&line=ffffff&point=ffffff&area=true&hide_border=true" width="100%" />
-</p>
-
-### Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Faanns1/Faanns1/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</p>
-
----
-
 ### Connect With Me
 
 <p align="center">
