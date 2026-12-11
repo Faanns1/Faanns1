@@ -15,7 +15,7 @@ I'm an Informatics student at **Universitas Amikom Yogyakarta** who enjoys build
 - Informatics Student
 - UI/UX Design Enthusiast
 - Frontend Development
-- Currently exploring web development
+- Machine Learning
 
 *“Selalu profesional di segala urusan.”*
 
