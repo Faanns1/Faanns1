@@ -1,7 +1,7 @@
 # Farhan Ardiansyah
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=9CA3AF&center=true&vCenter=true&width=500&lines=Informatics+Student;UI%2FUX+Designer;Frontend+Developer;Design.+Code.+Create." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=9CA3AF&center=true&vCenter=true&width=500&lines=Informatics+Student;UI%2FUX+Designer;Frontend+Developer;MachineLearning;Design.+Code.+Create." />
 </p>
 
 <p align="center">
