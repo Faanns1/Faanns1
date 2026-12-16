@@ -55,10 +55,6 @@ I'm an Informatics student at **Universitas Amikom Yogyakarta** who enjoys build
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Faanns1&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution graph" />
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/Faanns1/Faanns1/output/snake.svg" width="100%" alt="Contribution snake" />
 </p>
 
