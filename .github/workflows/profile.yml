@@ -1,0 +1,74 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update recent commits
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import html, json, os, re, urllib.request
+
+          user = os.environ["GITHUB_REPOSITORY_OWNER"]
+          url = f"https://api.github.com/search/commits?q=author:{user}&sort=author-date&order=desc&per_page=50"
+          req = urllib.request.Request(url, headers={
+              "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+              "Accept": "application/vnd.github+json",
+          })
+          with urllib.request.urlopen(req) as res:
+              items = json.load(res)["items"]
+
+          rows = []
+          for c in items:
+              repo = c["repository"]
+              # skip private repos and the profile repo itself
+              if repo["private"] or repo["name"].lower() == user.lower():
+                  continue
+              msg = (c["commit"]["message"].splitlines() or [""])[0][:70]
+              msg = html.escape(msg).replace("|", "&#124;")
+              for ch in "[]*_`~":
+                  msg = msg.replace(ch, f"&#{ord(ch)};")
+              date = c["commit"]["author"]["date"][:10]
+              rows.append(f"| {date} | [{repo['name']}]({repo['html_url']}) | [`{c['sha'][:7]}`]({c['html_url']}) {msg} |")
+              if len(rows) == 8:
+                  break
+
+          body = "| Tanggal | Repository | Commit |\n|---|---|---|\n" + "\n".join(rows) if rows else "_Belum ada commit publik._"
+          text = open("README.md", encoding="utf-8").read()
+          block = f"<!--COMMITS:START-->\n{body}\n<!--COMMITS:END-->"
+          new = re.sub(r"<!--COMMITS:START-->.*?<!--COMMITS:END-->", lambda m: block, text, flags=re.S)
+          open("README.md", "w", encoding="utf-8").write(new)
+          PY
+
+      - name: Commit README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "chore: update recent commits" && git push)
+
+      - name: Generate snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: dist/snake.svg?palette=github-dark
+
+      - name: Publish snake
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
