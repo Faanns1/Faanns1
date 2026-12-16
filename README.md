@@ -30,7 +30,16 @@ I'm an Informatics student at **Universitas Amikom Yogyakarta** who enjoys build
 ### 🕒 Recent Commits
 
 <!--COMMITS:START-->
-_Daftar commit akan muncul setelah workflow dijalankan._
+| Tanggal | Repository | Commit |
+|---|---|---|
+| 2026-07-15 | [FashionAgentAI](https://github.com/Faanns1/FashionAgentAI) | [`2f74934`](https://github.com/Faanns1/FashionAgentAI/commit/2f749342d5d1c7ee0d3cbe7e308f968dd6e1c3b5) perubahan sidebar prompt |
+| 2026-07-12 | [FashionAgentAI](https://github.com/Faanns1/FashionAgentAI) | [`f292935`](https://github.com/Faanns1/FashionAgentAI/commit/f292935c81e7e49c84af2538554b2db6bdbc3e2b) Update README.md with project details and features |
+| 2026-07-12 | [FashionAgentAI](https://github.com/Faanns1/FashionAgentAI) | [`e987ce8`](https://github.com/Faanns1/FashionAgentAI/commit/e987ce88053de13a0498350287168621ab3ba16c) Initial commit |
+| 2026-06-17 | [Tiny-GPT-saya](https://github.com/Faanns1/Tiny-GPT-saya) | [`332aa7d`](https://github.com/Faanns1/Tiny-GPT-saya/commit/332aa7d8088d6c78c1cae02bd7bbdc9983341d71) Add TinyGPT tokenizer experiments |
+| 2026-05-20 | [project-digital-business](https://github.com/Faanns1/project-digital-business) | [`a5c55cc`](https://github.com/Faanns1/project-digital-business/commit/a5c55cc8dad0ec52ed259c1dba6e914b0e5554a7) Update README.md |
+| 2026-05-20 | [project-digital-business](https://github.com/Faanns1/project-digital-business) | [`114e517`](https://github.com/Faanns1/project-digital-business/commit/114e5179af932b592ffd58dcf883143c337d17ea) bikin folder aset |
+| 2026-05-20 | [project-digital-business](https://github.com/Faanns1/project-digital-business) | [`102824d`](https://github.com/Faanns1/project-digital-business/commit/102824dedd604f7037be18b3bc38867ec8583b11) first commit HTML |
+| 2026-05-20 | [project-digital-business](https://github.com/Faanns1/project-digital-business) | [`82719c9`](https://github.com/Faanns1/project-digital-business/commit/82719c974c28e3794cf1ed57fc08113aa47c2d3c) first commit HTML |
 <!--COMMITS:END-->
 
 ---
