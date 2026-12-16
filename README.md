@@ -22,7 +22,7 @@ I'm an Informatics student at **Universitas Amikom Yogyakarta** who enjoys build
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,figma,github,vscode&theme=dark" alt="HTML, CSS, Figma, GitHub, VS Code" />
+   <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,vite,figma,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Vue, Vite, Figma, GitHub, VS Code" />
 </p>
 
 ---
