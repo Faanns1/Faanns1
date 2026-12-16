@@ -3,17 +3,18 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=F87171&center=true&vCenter=true&width=500&lines=Informatics+Student;UI%2FUX+Designer;Frontend+Developer;Machine+Learning" alt="Informatics Student, UI/UX Designer, Frontend Developer, Machine Learning" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=F87171&center=true&vCenter=true&width=500&lines=Informatics+Student;UI%2FUX+Designer;Frontend+Developer;Machine+Learning;AI+Enginer" alt="Informatics Student, UI/UX Designer, Frontend Developer, Machine Learning, AI Enginer" />
 </p>
 
 ### 👋 About Me
 
 I'm an Informatics student at **Universitas Amikom Yogyakarta** who enjoys building digital experiences through design and technology.
 
-- 🎓 Informatics Student
-- 🎨 UI/UX Design Enthusiast
-- 💻 Frontend Development
-- 🤖 Machine Learning
+- Informatics Student
+- UI/UX Design Enthusiast
+- Frontend Development
+- Machine Learning
+- AI Enginer
 
 > *“Selalu profesional di segala urusan.”*
 
